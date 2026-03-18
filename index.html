@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Irfan Shabbir Mahat | Professional Video Editor</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Syncopate:wght@700&family=Outfit:wght@300;400;700;900&display=swap');
+        :root { --emerald: #004B33; --gold: #d4af37; }
+        body { background-color: #050505; color: #fff; font-family: 'Outfit', sans-serif; overflow-x: hidden; scroll-behavior: smooth; }
+        .bg-gradient-overlay {
+            background: radial-gradient(circle at 10% 20%, rgba(0, 75, 51, 0.08) 0%, transparent 40%),
+                        radial-gradient(circle at 90% 80%, rgba(212, 175, 55, 0.04) 0%, transparent 40%);
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1;
+        }
+
+        /* PROGRESS BAR ANIMATION */
+        @keyframes fillBar { from { width: 0; } to { width: var(--w); } }
+        .bar-bg { width: 100%; height: 6px; background: rgba(255,255,255,0.05); border-radius: 10px; margin-top: 8px; overflow: hidden; }
+        .bar-fill { height: 100%; background: var(--gold); width: 0; box-shadow: 0 0 10px var(--gold); }
+        .aos-animate .bar-fill { animation: fillBar 2s ease-out forwards; width: var(--w); }
+
+        .main-title { font-family: 'Syncopate', sans-serif; background: linear-gradient(90deg, #fff, var(--gold), #fff); -webkit-background-clip: text; -webkit-text-fill-color: transparent; letter-spacing: 10px; font-size: clamp(2rem, 6vw, 4rem); text-transform: uppercase; }
+        .section-compact { padding: 4rem 8%; }
+        
+        .glass-card {
+            background: rgba(255, 255, 255, 0.02); backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05); border-radius: 12px;
+            transition: 0.3s ease; cursor: pointer;
+        }
+        .glass-card:active { transform: scale(0.98); border-color: var(--gold); box-shadow: 0 0 30px rgba(212, 175, 55, 0.4); }
+        .glass-card:hover { border-color: rgba(212, 175, 55, 0.3); }
+        .btn-gold { background: var(--gold); color: #000; padding: 0.6rem 1.5rem; font-weight: 900; text-transform: uppercase; letter-spacing: 2px; font-size: 0.65rem; border-radius: 4px; transition: 0.3s; }
+        iframe { border-radius: 8px; border: 1px solid rgba(255,255,255,0.05); }
+    </style>
+</head>
+<body>
+    <div class="bg-gradient-overlay"></div>
+    <nav class="fixed top-0 w-full p-4 flex justify-between items-center z-50 bg-black/60 backdrop-blur-md border-b border-white/5">
+        <div class="text-xl font-black tracking-tighter uppercase italic text-white">ISM<span class="text-gold">.</span></div>
+        <div class="hidden md:flex gap-10 text-[9px] uppercase font-bold tracking-[0.4em] opacity-60">
+            <a href="#about" class="hover:text-gold transition font-bold">About Us</a>
+            <a href="#skills" class="hover:text-gold transition font-bold">Skills</a>
+            <a href="#portfolio" class="hover:text-gold transition font-bold">Portfolio</a>
+            <a href="#contact" class="hover:text-gold transition font-bold">Contact</a>
+        </div>
+        <a href="https://drive.google.com/file/d/1yM2qF6hMZEIFWGXVq9GTKkicOmmAj8bG/view?usp=sharing" target="_blank" class="btn-gold hidden md:block text-[8px]">Download CV</a>
+    </nav>
+
+    <section class="flex flex-col items-center justify-center text-center px-6 pt-36 pb-12">
+        <div data-aos="fade-up">
+            <p class="text-emerald-500 tracking-[1.2em] text-[7px] font-bold uppercase mb-2">State Level Award Winner</p>
+            <h1 class="main-title font-black mb-3 text-4xl leading-none text-white">IRFAN MAHAT</h1>
+            <p class="text-zinc-500 tracking-[0.4em] text-[9px] uppercase italic mb-6 text-gold italic font-bold">Ready to leave a mark?</p>
+            <div class="flex gap-4 justify-center">
+                <a href="#portfolio" class="btn-gold">Explore Work</a>
+                <a href="https://drive.google.com/file/d/1yM2qF6hMZEIFWGXVq9GTKkicOmmAj8bG/view?usp=sharing" target="_blank" class="px-7 py-2.5 border border-white/10 text-white font-bold uppercase tracking-widest text-[8px] hover:bg-white hover:text-black transition">Resume</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section-compact">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+            <div class="relative glass-card p-0" data-aos="fade-right">
+                <div class="aspect-[4/5] bg-zinc-900 rounded-xl overflow-hidden border border-white/5">
+                    <img src="user.png" alt="Irfan Mahat" class="w-full h-full object-cover grayscale hover:grayscale-0 transition duration-1000">
+                </div>
+            </div>
+            <div data-aos="fade-left">
+                <h2 class="text-2xl font-black italic mb-2 uppercase text-gold">The Editor</h2>
+                <div class="w-16 h-1 bg-emerald-500 mb-6"></div>
+                <div class="space-y-4 text-zinc-400 text-sm leading-relaxed font-light">
+                    <p>I am <strong class="text-white">Irfan Shabbir Mahat</strong>, a professional Video Editor and Filmmaker specializing in high-impact cinematic storytelling. With a state-level award for <strong class="text-gold">'Gajar'</strong>, I transform raw footage into visual masterpieces.</p>
+                    <p>Contact: +91 8625003658 | Email: irfanmahat35@gmail.com</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section-compact bg-black/40">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16">
+            <div class="glass-card p-6">
+                <h3 class="text-[10px] font-bold tracking-[0.6em] text-gold uppercase mb-8 border-l-2 border-gold pl-4 italic">Software Stack</h3>
+                <div class="space-y-8">
+                    <div class="flex items-center gap-4">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/4/40/Adobe_Premiere_Pro_CC_icon.svg" class="w-10 h-10">
+                        <div class="flex-1">
+                            <p class="text-[9px] font-bold uppercase tracking-widest opacity-60">Premiere Pro - 95%</p>
+                            <div class="bar-bg"><div class="bar-fill" style="--w: 95%;" data-aos="fade"></div></div>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/c/cb/Adobe_After_Effects_CC_icon.svg" class="w-10 h-10">
+                        <div class="flex-1">
+                            <p class="text-[9px] font-bold uppercase tracking-widest opacity-60">After Effects - 85%</p>
+                            <div class="bar-bg"><div class="bar-fill" style="--w: 85%;" data-aos="fade"></div></div>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/a/af/Adobe_Photoshop_CC_icon.svg" class="w-10 h-10">
+                        <div class="flex-1">
+                            <p class="text-[9px] font-bold uppercase tracking-widest opacity-60">Photoshop - 90%</p>
+                            <div class="bar-bg"><div class="bar-fill" style="--w: 90%;" data-aos="fade"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <h3 class="text-[10px] font-bold tracking-[0.6em] text-emerald-500 uppercase mb-8 border-l-2 border-emerald-500 pl-4 italic">Expertise</h3>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="glass-card p-5 text-center"><p class="text-[8px] font-bold uppercase tracking-wider">Color Grading</p></div>
+                    <div class="glass-card p-5 text-center"><p class="text-[8px] font-bold uppercase tracking-wider">Motion Graphics</p></div>
+                    <div class="glass-card p-5 text-center"><p class="text-[8px] font-bold uppercase tracking-wider">Sound Design</p></div>
+                    <div class="glass-card p-5 text-center"><p class="text-[8px] font-bold uppercase tracking-wider">VFX</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="section-compact">
+        <div class="max-w-7xl mx-auto space-y-24">
+            <div data-aos="fade-up">
+                <h3 class="text-center text-[9px] font-bold tracking-[0.8em] text-zinc-500 uppercase mb-10 italic">Showreels</h3>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="glass-card p-4 text-center border-gold/10">
+                        <div class="aspect-video bg-black rounded overflow-hidden">
+                            <iframe class="w-full h-full" src="https://www.youtube.com/embed/muPvv-IKk6M" allowfullscreen></iframe>
+                        </div>
+                        <p class="mt-4 text-[8px] font-bold tracking-widest uppercase text-gold">Editing Showreel</p>
+                    </div>
+                    <div class="glass-card p-4 text-center border-emerald-500/10">
+                        <div class="aspect-video bg-black rounded overflow-hidden">
+                            <iframe class="w-full h-full" src="https://www.youtube.com/embed/eCK2gaR9oDY" allowfullscreen></iframe>
+                        </div>
+                        <p class="mt-4 text-[8px] font-bold tracking-widest uppercase text-emerald-500">Motion Showreel</p>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="text-[10px] font-bold tracking-[0.6em] text-white uppercase mb-8 border-l-2 border-white pl-4 italic">Motion Graphics</h3>
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+                    <div class="glass-card p-1"><iframe class="w-full aspect-video" src="https://www.youtube.com/embed/CIBaWcbLeKo"></iframe></div>
+                    <div class="glass-card p-1"><iframe class="w-full aspect-video" src="https://www.youtube.com/embed/Jq33VFdw1NQ"></iframe></div>
+                    <div class="glass-card p-1"><iframe class="w-full aspect-video" src="https://www.youtube.com/embed/VMnoFN3Il8g"></iframe></div>
+                    <div class="glass-card p-1"><iframe class="w-full aspect-video" src="https://www.youtube.com/embed/80pQMwvWFak"></iframe></div>
+                    <div class="glass-card p-1"><iframe class="w-full aspect-video" src="https://www.youtube.com/embed/VOvZgxjAgeM"></iframe></div>
+                    <div class="glass-card p-1"><iframe class="w-full aspect-video" src="https://www.youtube.com/embed/pKmftvWCHKE"></iframe></div>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="text-[10px] font-bold tracking-[0.6em] text-gold uppercase mb-8 border-l-2 border-gold pl-4 italic">Commercial Ads</h3>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="glass-card p-1"><iframe class="w-full aspect-video" src="https://www.youtube.com/embed/gfBk6CU_GZQ"></iframe></div>
+                    <div class="glass-card p-1"><iframe class="w-full aspect-video" src="https://www.youtube.com/embed/f5tbeKHT__Y"></iframe></div>
+                    <div class="glass-card p-1"><iframe class="w-full aspect-video" src="https://www.youtube.com/embed/d23iBFAARdw"></iframe></div>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="text-[10px] font-bold tracking-[0.6em] text-emerald-500 uppercase mb-8 border-l-2 border-emerald-500 pl-4 italic">Short Films</h3>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="glass-card p-1"><iframe class="w-full aspect-video" src="https://www.youtube.com/embed/V2OaYiKd0Mk"></iframe></div>
+                    <div class="glass-card p-1"><iframe class="w-full aspect-video" src="https://www.youtube.com/embed/ff7u5dwzhHw"></iframe></div>
+                    <div class="glass-card p-1"><iframe class="w-full aspect-video" src="https://www.youtube.com/embed/5oMdMxCBZx8"></iframe></div>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="text-[10px] font-bold tracking-[0.6em] text-zinc-500 uppercase mb-8 border-l-2 border-white pl-4 italic">Vertical Visuals</h3>
+                <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3">
+                    <div class="glass-card p-1"><iframe class="w-full aspect-[9/16]" src="https://www.youtube.com/embed?listType=playlist&list=PL5PmvlM6iQs4QquN6TOnUYngDwgtu1P5L&index=1"></iframe></div>
+                    <div class="glass-card p-1"><iframe class="w-full aspect-[9/16]" src="https://www.youtube.com/embed?listType=playlist&list=PL5PmvlM6iQs4QquN6TOnUYngDwgtu1P5L&index=2"></iframe></div>
+                    <div class="glass-card p-1"><iframe class="w-full aspect-[9/16]" src="https://www.youtube.com/embed?listType=playlist&list=PL5PmvlM6iQs4QquN6TOnUYngDwgtu1P5L&index=3"></iframe></div>
+                    <div class="glass-card p-1"><iframe class="w-full aspect-[9/16]" src="https://www.youtube.com/embed?listType=playlist&list=PL5PmvlM6iQs4QquN6TOnUYngDwgtu1P5L&index=4"></iframe></div>
+                    <div class="glass-card p-1"><iframe class="w-full aspect-[9/16]" src="https://www.youtube.com/embed?listType=playlist&list=PL5PmvlM6iQs4QquN6TOnUYngDwgtu1P5L&index=5"></iframe></div>
+                    <div class="glass-card p-1"><iframe class="w-full aspect-[9/16]" src="https://www.youtube.com/embed?listType=playlist&list=PL5PmvlM6iQs4QquN6TOnUYngDwgtu1P5L&index=6"></iframe></div>
+                    <div class="glass-card p-1"><iframe class="w-full aspect-[9/16]" src="https://www.youtube.com/embed?listType=playlist&list=PL5PmvlM6iQs4QquN6TOnUYngDwgtu1P5L&index=7"></iframe></div>
+                    <div class="glass-card p-1"><iframe class="w-full aspect-[9/16]" src="https://www.youtube.com/embed?listType=playlist&list=PL5PmvlM6iQs4QquN6TOnUYngDwgtu1P5L&index=8"></iframe></div>
+                    <div class="glass-card p-1"><iframe class="w-full aspect-[9/16]" src="https://www.youtube.com/embed?listType=playlist&list=PL5PmvlM6iQs4QquN6TOnUYngDwgtu1P5L&index=9"></iframe></div>
+                    <div class="glass-card p-1"><iframe class="w-full aspect-[9/16]" src="https://www.youtube.com/embed?listType=playlist&list=PL5PmvlM6iQs4QquN6TOnUYngDwgtu1P5L&index=10"></iframe></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section-compact pb-20">
+        <div class="max-w-xl mx-auto glass-card p-10 text-center shadow-2xl" data-aos="flip-up">
+            <h2 class="text-xl font-black mb-6 uppercase italic text-white tracking-widest font-bold">Ready to leave a mark?</h2>
+            <form action="https://formspree.io/f/irfanmahat35@gmail.com" method="POST" class="space-y-4">
+                <input type="text" name="name" placeholder="Name" required class="p-4 bg-white/5 border border-white/10 rounded w-full text-[10px] outline-none focus:border-gold">
+                <input type="email" name="email" placeholder="Email" required class="p-4 bg-white/5 border border-white/10 rounded w-full text-[10px] outline-none focus:border-gold">
+                <button type="submit" class="w-full py-5 bg-white text-black font-black uppercase text-[10px] hover:bg-gold transition shadow-lg">Send Message</button>
+            </form>
+            <p class="mt-8 text-[9px] text-zinc-500 uppercase tracking-widest font-bold font-bold">Contact: +91 8625003658 | irfanmahat35@gmail.com</p>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center opacity-20 text-[6px] uppercase tracking-[1.5em]">Irfan Shabbir Mahat © 2026</footer>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/js/all.min.js"></script>
+    <script>AOS.init({ duration: 1000, once: true });</script>
+</body>
+</html>
